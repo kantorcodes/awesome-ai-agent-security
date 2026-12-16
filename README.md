@@ -167,6 +167,7 @@ MCP lets agents connect to external tools and data. Every tool description and t
 
 - 🛠️ [Presidio (Microsoft)](https://github.com/microsoft/presidio) — Detect and redact PII across text, images, and structured data. Apache-2.0.
 - 🛠️ [E2B](https://github.com/e2b-dev/e2b) — Open-source cloud sandbox for safely executing LLM-generated code. Apache-2.0.
+- 💼 [Eased](https://eased.ai) — Hosted sandboxes that give each agent its own virtual machine with no route to other sandboxes or internal networks and none of the provider's credentials inside, so a hijacked agent can only damage its own box.
 
 ### Commercial Platforms
 
